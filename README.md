@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NextOps Industrial - Dashboard UI
 ## Azure VM Deployment Guide (Nginx)
 
@@ -149,3 +150,7 @@ http://<YOUR_AZURE_PUBLIC_IP>
 ```
 
 Your NextOps Industrial condition monitoring dashboard will load and connect to your live query service API.
+=======
+# NexOpsAppDashboard
+Hands-on deployment, configuration and troubleshooting of the NextOps Industrial Thermal Power Generation Dashboard.
+>>>>>>> refs/remotes/origin/main
